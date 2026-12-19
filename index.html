@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe Glow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <h1>TIC TAC TOE <span>GLOW</span></h1>
+        <p class="subtitle">Choose your mode and start playing!</p>
+
+        <div class="mode">
+            <button id="twoPlayer">2 Players</button>
+            <button id="computer">Vs Computer</button>
+        </div>
+
+        <div class="scoreboard">
+            <div class="score x-score">
+                <h3>PLAYER X</h3>
+                <p id="scoreX">0</p>
+            </div>
+            <div class="score o-score">
+                <h3>PLAYER O</h3>
+                <p id="scoreO">0</p>
+            </div>
+        </div>
+
+        <h2 id="status">Player X's Turn</h2>
+
+        <div class="board" id="board">
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+            <button class="cell"></button>
+        </div>
+
+        <button id="restart" class="restart">RESTART GAME</button>
+        <button id="resetScore" class="reset">RESET SCORES</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,171 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle, #171044, #050312);
+    font-family: Arial, sans-serif;
+    color: white;
+    padding: 20px;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 430px;
+    text-align: center;
+    padding: 25px;
+    border: 2px solid #652cff;
+    border-radius: 20px;
+    background: #0c0925;
+    box-shadow: 0 0 25px #5426ff;
+}
+
+h1 {
+    font-size: 29px;
+    color: #fff;
+    text-shadow: 0 0 12px #238cff;
+}
+
+h1 span {
+    color: #ff3c8e;
+}
+
+.subtitle {
+    margin: 12px 0 20px;
+    color: #aaa;
+}
+
+.mode {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+button {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.mode button {
+    flex: 1;
+    padding: 12px 5px;
+    border: 1px solid #258cff;
+    border-radius: 8px;
+    background: #15103a;
+    color: white;
+}
+
+.mode button.active {
+    background: #235cff;
+    box-shadow: 0 0 15px #258cff;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0;
+}
+
+.score h3 {
+    font-size: 14px;
+}
+
+.score p {
+    font-size: 28px;
+    margin-top: 5px;
+}
+
+.x-score {
+    color: #ff405c;
+}
+
+.o-score {
+    color: #22caff;
+}
+
+#status {
+    color: #fff;
+    font-size: 19px;
+    margin: 20px 0;
+    text-shadow: 0 0 10px #278cff;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    max-width: 320px;
+    margin: auto;
+}
+
+.cell {
+    aspect-ratio: 1;
+    border: 2px solid #267dff;
+    border-radius: 12px;
+    background: #100d32;
+    color: #22caff;
+    font-size: 48px;
+    box-shadow: 0 0 10px #176cff;
+    transition: 0.2s;
+}
+
+.cell:hover {
+    background: #21165a;
+    box-shadow: 0 0 20px #258cff;
+}
+
+.cell.x {
+    color: #ff405c;
+    text-shadow: 0 0 15px #ff1744;
+}
+
+.cell.o {
+    color: #22caff;
+    text-shadow: 0 0 15px #00cfff;
+}
+
+.cell:disabled {
+    cursor: not-allowed;
+}
+
+.restart, .reset {
+    width: 100%;
+    padding: 13px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    background: linear-gradient(90deg, #176cff, #8b35ff);
+    box-shadow: 0 0 15px #5426ff;
+}
+
+.reset {
+    background: #292044;
+    box-shadow: none;
+}
+
+button:focus-visible {
+    outline: 3px solid white;
+    outline-offset: 3px;
+}
+
+@media (max-width: 400px) {
+    .game-container {
+        padding: 16px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .cell {
+        font-size: 40px;
+    }
+}
